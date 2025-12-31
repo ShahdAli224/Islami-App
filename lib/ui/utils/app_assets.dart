@@ -16,5 +16,13 @@ abstract final class AppAssets {
   static const String imgRightCorner = '${_base}img_right_corner.png';
   static const String ahadethTabBg = '${_base}ahadeth_tab_bg.png';
   static const String hadethCardBg = '${_base}hadeth_card_bg.png';
+  static const String bearish = '${_base}bearish.png';
+  static const String welcomToIslamy = '${_base}kabba.png';
+  static const String radio = '${_base}radio.png';
+  static const String readingQuran = '${_base}reading.png';
+  static const String welcomeImg = '${_base}welcom_img.png';
+  static const String bgSebha='${_base}background_sebha.png';
+  static const String headSebha='${_base}headsebha.png';
+  static const String bodySebha='${_base}sebhabody.png';
 
 }

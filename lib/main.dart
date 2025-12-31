@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:islami_c17/ui/screens/hadeth_details/hadeth_details.dart';
 import 'package:islami_c17/ui/screens/main/main.dart';
+import 'package:islami_c17/ui/screens/onboarding/onboarding_page.dart';
 import 'package:islami_c17/ui/screens/splash/splash.dart';
 import 'package:islami_c17/ui/screens/sura_details/sura_details.dart';
 
@@ -19,7 +20,8 @@ class MyApp extends StatelessWidget {
         Splash.routeName: (_) => Splash(),
         Main.routeName: (_) => Main(),
         SuraDetails.routeName: (_) => SuraDetails(),
-        HadethDetails.routeName: (_) => HadethDetails()
+        HadethDetails.routeName: (_) => HadethDetails(),
+        Onboarding_Page.routeName:(_)=>Onboarding_Page()
       },
       initialRoute: Splash.routeName,
     );

@@ -37,4 +37,19 @@ abstract final class AppStyles {
     color: AppColors.lightBlack,
     fontWeight: FontWeight.bold,
   );
+  static const TextStyle goldBold24 = TextStyle(
+    fontSize: 24,
+    color: AppColors.gold,
+    fontWeight: FontWeight.w700,
+  );
+  static const TextStyle goldBold16 = TextStyle(
+    fontSize: 16,
+    color: AppColors.gold,
+    fontWeight: FontWeight.w700,
+  );
+  static const TextStyle goldBold36 = TextStyle(
+    fontSize: 36,
+    color: AppColors.gold,
+    fontWeight: FontWeight.w700,
+  );
 }
